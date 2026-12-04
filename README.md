@@ -172,7 +172,7 @@ The Django project package is `backend/pactum`. Its settings:
 - Use SQLite unless `DB_HOST` is set, in which case PostgreSQL is configured.
 - Use a seven-day HTTP-only session cookie.
 - Allow the configured local and production frontend origins.
-- Use console email delivery by default and SMTP when configured.
+- Use console email delivery by default and SMTP when configured. 
 
 `manage.py` sets the development server's default port to `8081`:
 
